@@ -28,6 +28,7 @@ const mainModalPanels = [
 'modalGrades',
 'modalOmsLink',
 'modalRVF',
+'modalTFF',
 'modalRawScore',
 'modalDocuments',
 'modalLIS',
@@ -52,6 +53,7 @@ JHSRS:'RawScore', SHSRS1stSem:'RawScore', SHSRS2ndSem:'RawScore'
 const modalPanelMap = {
 'CONSOLIDATED GRADES':'modalGrades',
 'ONLINE MONITORING SYSTEM (OMS)':'modalOmsLink',
+'TEACHERS FILE and FOLDER':'modalTFF',
 'Record Video Folder':'modalRVF',
 'Raw Scores':'modalRawScore',
 'DOCUMENTS':'modalDocuments',
